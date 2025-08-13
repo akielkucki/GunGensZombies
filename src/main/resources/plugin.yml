@@ -1,0 +1,9 @@
+name: DayZ
+version: '1.0-SNAPSHOT'
+main: com.obsydian.dayz.DayZ
+api-version: '1.21'
+commands:
+  setzregion:
+    description: sets 2 z regions
+  zombieloot:
+    description: The zombie loot utility command
